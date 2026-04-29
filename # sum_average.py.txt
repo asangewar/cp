@@ -1,0 +1,21 @@
+# sum_average.py
+
+n = int(input("Enter how many numbers: "))
+sum = 0
+
+for i in range(1, n + 1):
+    num = float(input(f"Enter number {i}: "))
+    sum += num
+
+average = sum / n
+
+print("Sum =", sum)
+print("Average =", average)
+
+output:
+Enter how many numbers: 3
+Enter number 1: 10
+Enter number 2: 20
+Enter number 3: 30
+Sum = 60.0
+Average = 20.0
